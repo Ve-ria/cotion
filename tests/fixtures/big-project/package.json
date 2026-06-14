@@ -1,0 +1,10 @@
+{
+  "name": "big-cotion-fixture",
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "lint": "node scripts/lint.mjs",
+    "test": "node scripts/test.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}

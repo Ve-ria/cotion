@@ -1,0 +1,48 @@
+{
+  "name": "@syd3ac/cotion",
+  "version": "0.1.0",
+  "description": "AI based workflow tools",
+  "type": "module",
+  "bin": {
+    "cotion": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "rm -rf dist && tsc -p tsconfig.json && mkdir -p dist/templates && cp src/templates/cotion.md src/templates/cotion.ts dist/templates/",
+    "start": "node dist/cli.js",
+    "test": "vitest run",
+    "test:e2e": "vitest run tests/e2e.test.ts",
+    "check": "pnpm build && pnpm test"
+  },
+  "dependencies": {
+    "cac": "^7.0.0",
+    "esbuild": "^0.28.0",
+    "execa": "^9.6.1",
+    "fast-glob": "^3.3.3",
+    "ink": "^7.0.1",
+    "ink-select-input": "^6.2.0",
+    "ink-text-input": "^6.0.0",
+    "react": "^19.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@types/react": "^19.2.14",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.5"
+  },
+  "packageManager": "pnpm@10.32.1",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  }
+}

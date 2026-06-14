@@ -1,0 +1,3 @@
+{"type":"artifact","name":"changed-file","path":"tmp/cotion-write-test.txt","summary":"File created by the workflow"}
+{"type":"result","result":"Tests passed and tmp/cotion-write-test.txt was written.","summary":"Write test completed"}
+{"type":"status","status":"success","suggestions":[]}

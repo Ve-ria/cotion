@@ -1,0 +1,2 @@
+{"type":"artifact","name":"write-test-result","value":"Successfully wrote tmp/cotion-write-test.txt with the expected content.","summary":"Write-test workflow result"}
+{"type":"status","status":"success","result":"tmp/cotion-write-test.txt was written with the expected content.","suggestions":[]}
